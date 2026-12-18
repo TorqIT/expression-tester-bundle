@@ -20,7 +20,7 @@
       "api": ""
     },
     "globalName": "torq_expression_tester_bundle",
-    "pluginVersion": "2.9.0",
+    "pluginVersion": "2.9.7",
     "publicPath": "/bundles/torqpimcoreexpressiontester/build/"
   },
   "shared": [
@@ -34,8 +34,8 @@
         "js": {
           "async": [],
           "sync": [
-            "static/js/async/285.c364fc8b.js",
-            "static/js/async/73.131471be.js"
+            "static/js/async/285.5d784470.js",
+            "static/js/async/73.b225e31a.js"
           ]
         },
         "css": {
@@ -43,7 +43,8 @@
           "sync": []
         }
       },
-      "fallback": ""
+      "fallback": "",
+      "shareScope": "default"
     },
     {
       "id": "torq_expression_tester_bundle:antd",
@@ -55,7 +56,7 @@
         "js": {
           "async": [],
           "sync": [
-            "static/js/async/753.948e5d3f.js"
+            "static/js/async/753.15f778c0.js"
           ]
         },
         "css": {
@@ -63,19 +64,20 @@
           "sync": []
         }
       },
-      "fallback": ""
+      "fallback": "",
+      "shareScope": "default"
     },
     {
       "id": "torq_expression_tester_bundle:react-dom",
       "name": "react-dom",
       "version": "18.3.1",
       "singleton": true,
-      "requiredVersion": "^18.3.1",
+      "requiredVersion": false,
       "assets": {
         "js": {
           "async": [],
           "sync": [
-            "static/js/814.2ba5cc1f.js",
+            "static/js/814.f46026bd.js",
             "static/js/remoteEntry.js"
           ]
         },
@@ -84,19 +86,20 @@
           "sync": []
         }
       },
-      "fallback": ""
+      "fallback": "",
+      "shareScope": "default"
     },
     {
       "id": "torq_expression_tester_bundle:react",
       "name": "react",
       "version": "18.3.1",
       "singleton": true,
-      "requiredVersion": "^18.3.1",
+      "requiredVersion": false,
       "assets": {
         "js": {
           "async": [],
           "sync": [
-            "static/js/814.2ba5cc1f.js",
+            "static/js/814.f46026bd.js",
             "static/js/remoteEntry.js"
           ]
         },
@@ -105,7 +108,8 @@
           "sync": []
         }
       },
-      "fallback": ""
+      "fallback": "",
+      "shareScope": "default"
     }
   ],
   "remotes": [
@@ -147,11 +151,11 @@
       "assets": {
         "js": {
           "sync": [
-            "static/js/async/__federation_expose_default_export.ec06d848.js"
+            "static/js/async/__federation_expose_default_export.1f275756.js"
           ],
           "async": [
             "static/js/async/649.6870cd2d.js",
-            "static/js/async/909.472b4311.js",
+            "static/js/async/909.97471ef3.js",
             "static/js/async/676.51af2cdb.js"
           ]
         },
