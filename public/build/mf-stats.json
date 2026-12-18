@@ -20,7 +20,7 @@
       "api": ""
     },
     "globalName": "torq_expression_tester_bundle",
-    "pluginVersion": "2.9.0",
+    "pluginVersion": "2.9.7",
     "publicPath": "/bundles/torqpimcoreexpressiontester/build/"
   },
   "shared": [
@@ -65,7 +65,7 @@
         "js": {
           "async": [],
           "sync": [
-            "static/js/async/753.948e5d3f.js"
+            "static/js/async/753.703a3e32.js"
           ]
         },
         "css": {
@@ -81,7 +81,7 @@
     },
     {
       "singleton": true,
-      "requiredVersion": "^18.3.1",
+      "requiredVersion": false,
       "shareScope": "default",
       "eager": true,
       "name": "react-dom",
@@ -106,7 +106,7 @@
     },
     {
       "singleton": true,
-      "requiredVersion": "^18.3.1",
+      "requiredVersion": false,
       "shareScope": "default",
       "eager": true,
       "name": "react",
