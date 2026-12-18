@@ -1,15 +1,12 @@
 {
   "allFiles": [
-    "/bundles/torqpimcoreexpressiontester/build/static/js/main.7af784c2.js",
+    "/bundles/torqpimcoreexpressiontester/build/static/js/main.3e2366db.js",
     "/bundles/torqpimcoreexpressiontester/build/static/js/remoteEntry.js",
-    "/bundles/torqpimcoreexpressiontester/build/static/js/async/285.c364fc8b.js",
-    "/bundles/torqpimcoreexpressiontester/build/static/js/async/909.472b4311.js",
-    "/bundles/torqpimcoreexpressiontester/build/static/js/async/__federation_expose_default_export.ec06d848.js",
-    "/bundles/torqpimcoreexpressiontester/build/static/js/async/73.131471be.js",
-    "/bundles/torqpimcoreexpressiontester/build/static/js/async/676.51af2cdb.js",
-    "/bundles/torqpimcoreexpressiontester/build/static/js/async/649.6870cd2d.js",
-    "/bundles/torqpimcoreexpressiontester/build/static/js/async/753.703a3e32.js",
-    "/bundles/torqpimcoreexpressiontester/build/static/js/814.2ba5cc1f.js",
+    "/bundles/torqpimcoreexpressiontester/build/static/js/async/334.053ced6a.js",
+    "/bundles/torqpimcoreexpressiontester/build/static/js/async/__federation_expose_default_export.8660b2e9.js",
+    "/bundles/torqpimcoreexpressiontester/build/static/js/async/978.febd67bd.js",
+    "/bundles/torqpimcoreexpressiontester/build/static/js/async/83.baec38c4.js",
+    "/bundles/torqpimcoreexpressiontester/build/static/js/814.b65f85d6.js",
     "/bundles/torqpimcoreexpressiontester/build/mf-stats.json",
     "/bundles/torqpimcoreexpressiontester/build/mf-manifest.json",
     "/bundles/torqpimcoreexpressiontester/build/main.html"
@@ -21,18 +18,15 @@
       ],
       "initial": {
         "js": [
-          "/bundles/torqpimcoreexpressiontester/build/static/js/814.2ba5cc1f.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/main.7af784c2.js"
+          "/bundles/torqpimcoreexpressiontester/build/static/js/814.b65f85d6.js",
+          "/bundles/torqpimcoreexpressiontester/build/static/js/main.3e2366db.js"
         ]
       },
       "async": {
         "js": [
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/753.703a3e32.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/649.6870cd2d.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/676.51af2cdb.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/73.131471be.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/909.472b4311.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/285.c364fc8b.js"
+          "/bundles/torqpimcoreexpressiontester/build/static/js/async/83.baec38c4.js",
+          "/bundles/torqpimcoreexpressiontester/build/static/js/async/978.febd67bd.js",
+          "/bundles/torqpimcoreexpressiontester/build/static/js/async/334.053ced6a.js"
         ]
       }
     },
@@ -44,13 +38,10 @@
       },
       "async": {
         "js": [
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/753.703a3e32.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/649.6870cd2d.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/676.51af2cdb.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/73.131471be.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/__federation_expose_default_export.ec06d848.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/909.472b4311.js",
-          "/bundles/torqpimcoreexpressiontester/build/static/js/async/285.c364fc8b.js"
+          "/bundles/torqpimcoreexpressiontester/build/static/js/async/83.baec38c4.js",
+          "/bundles/torqpimcoreexpressiontester/build/static/js/async/978.febd67bd.js",
+          "/bundles/torqpimcoreexpressiontester/build/static/js/async/__federation_expose_default_export.8660b2e9.js",
+          "/bundles/torqpimcoreexpressiontester/build/static/js/async/334.053ced6a.js"
         ]
       }
     }
